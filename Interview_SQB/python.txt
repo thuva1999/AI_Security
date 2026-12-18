@@ -1,0 +1,5 @@
+List	[10, 20, 30]	Ordered, changeable collection
+Tuple	(10, 20, 30)	Ordered, immutable collection
+Dictionary	"{""name"": ""Ali""}"	Key-value pairs
+Set	{1, 2, 3}	Unique values 
+
