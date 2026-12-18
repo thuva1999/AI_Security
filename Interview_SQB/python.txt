@@ -3,3 +3,65 @@ Tuple	(10, 20, 30)	Ordered, immutable collection
 Dictionary	"{""name"": ""Ali""}"	Key-value pairs
 Set	{1, 2, 3}	Unique values 
 
+Exercise 1 – Predict the output
+Question 1 (5 marks)
+
+What will this code print?
+x = 10
+y = 3
+
+print(x / y) = 3.33333
+print(x // y) = 3
+print(x % y) = 1
+print(x ** y) = 1000
+
+Exercise 2 – Data types
+Question 2 (5 marks)
+
+Identify the data type of each variable.
+a = 100 integer
+b = 45.5 float
+c = "SQB AI Department" string
+d = True boolean
+e = None nonedata type
+f = [10, 20, 30] list
+
+Exercise 3 – String manipulation
+Question 3 (5 marks)
+
+Write Python code that:
+1. Stores "  artificial intelligence  " in a variable.
+2. Removes the surrounding spaces.
+3. Converts the text to uppercase.
+4. Prints the length of the resulting string.
+
+x = "  artificial intelligence  "
+print(x.strip)
+x = x.strip()
+x=x.upper()
+
+print(len(x))
+
+Exercise 4 – Banking application
+Question 4 (5 marks)
+
+You are developing a simple transaction monitoring program.
+
+Given:
+transaction_amount = 7500customer_verified = True
+
+
+Write a Python condition that prints "Suspicious transaction" if:
+- The amount is greater than 5000.
+- The customer is verified.
+Otherwise, print "Normal transaction".
+
+transaction_amount = 7500
+customer_verified = True
+
+if transaction_amount > 5000 and customer_verified == True:
+    print ("Suspecious")
+else:
+    print("Normal")
+
+
